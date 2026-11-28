@@ -25,7 +25,6 @@
       "short": "ULaw",
       "oneYearFee": 10000,
       "twoYearFee": 11000,
-      "summary": "A one-year Master's, or two years with professional practice.",
       "intro": "The University of Law runs business Master's programmes alongside its law courses. Its MSc International Business Management is offered as a one-year course and as a two-year course with professional practice.",
       "coursesTitle": "Courses to ask about",
       "courses": [
@@ -40,10 +39,6 @@
         [
           "Second year",
           "Year 1 matches the one-year course. Year 2 is a work placement or a business project."
-        ],
-        [
-          "Intakes",
-          "Ask us which start dates are open for the reduced onshore fee."
         ]
       ],
       "source": "https://www.law.ac.uk/study/postgraduate/business/msc-international-business-management/"
@@ -54,8 +49,7 @@
       "short": "BPP",
       "oneYearFee": 10000,
       "twoYearFee": null,
-      "summary": "Professionally focused postgraduate study.",
-      "intro": "BPP University offers postgraduate study built around professions, from law and accountancy to leadership, health and digital marketing.",
+      "intro": "Tell us your subject and we will check which BPP postgraduate courses are open to you.",
       "coursesTitle": "Postgraduate subject areas",
       "courses": [
         "Law",
@@ -64,20 +58,7 @@
         "Nursing and Healthcare",
         "Digital Marketing"
       ],
-      "facts": [
-        [
-          "Your course",
-          "Tell us your subject and we will check which courses are open to you."
-        ],
-        [
-          "Two-year option",
-          "Not yet confirmed. Ask us before you plan around it."
-        ],
-        [
-          "Intakes",
-          "Ask us which start dates are open for the reduced onshore fee."
-        ]
-      ],
+      "facts": [],
       "source": "https://www.bpp.com/study/postgraduate"
     },
     {
@@ -86,8 +67,7 @@
       "short": "Arden",
       "oneYearFee": 10000,
       "twoYearFee": null,
-      "summary": "A wide choice of business, computing and health Master's.",
-      "intro": "Arden University lists Master's courses across business, project management, computing and health.",
+      "intro": "Arden University lists Master's courses in business, project management, computing and health.",
       "coursesTitle": "Courses to ask about",
       "courses": [
         "MSc International Business Management",
@@ -102,16 +82,8 @@
       ],
       "facts": [
         [
-          "Your course",
+          "Student visa",
           "Not every course is open to Student visa applicants. We check this with you first."
-        ],
-        [
-          "Two-year option",
-          "Not yet confirmed. Ask us before you plan around it."
-        ],
-        [
-          "Intakes",
-          "Ask us which start dates are open for the reduced onshore fee."
         ]
       ],
       "source": "https://arden.ac.uk/international-students/find-a-course"

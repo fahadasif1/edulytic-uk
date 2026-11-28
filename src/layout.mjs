@@ -55,7 +55,7 @@ ${ready ? '' : '<p class="preview-bar">Preview site. Fees are example figures an
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Main">
       ${nav.map(([href, label, id]) => `<a href="${root}${href}"${page === id ? ' aria-current="page"' : ''}>${esc(label)}</a>`).join('\n      ')}
-      <a class="btn btn-navy" href="${root}enquire/"${page === 'enquire' ? ' aria-current="page"' : ''}>Check my fee</a>
+      <a class="btn" href="${root}enquire/"${page === 'enquire' ? ' aria-current="page"' : ''}>Ask about your fee</a>
     </nav>
   </div>
 </header>
@@ -78,7 +78,7 @@ ${body}
       <ul>${contactLinks(config).map((l) => `<li>${l}</li>`).join('')}<li><a href="${root}enquire/">Send an enquiry</a></li></ul>
     </div>
     <div>
-      <h2>Follow</h2>
+      <h2>Social</h2>
       <ul>
         <li><a href="https://www.facebook.com/edulyticuk" rel="noopener">Facebook</a></li>
         <li><a href="https://www.instagram.com/edulyticuk" rel="noopener">Instagram</a></li>

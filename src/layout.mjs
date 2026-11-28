@@ -51,11 +51,11 @@ ${canonical}
 ${ready ? '' : '<p class="preview-bar">Preview site. Fees are example figures and contact details are not yet added.</p>'}
 <header class="top">
   <div class="wrap top-in">
-    <a class="brand" href="${home}"><img src="${root}assets/logo-on-light.png" alt="Edulytic" width="156" height="38"><span>UK</span></a>
+    <a class="brand" href="${home}"><img src="${root}assets/logo-on-dark.png" alt="Edulytic" width="156" height="38"><span>UK</span></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Main">
       ${nav.map(([href, label, id]) => `<a href="${root}${href}"${page === id ? ' aria-current="page"' : ''}>${esc(label)}</a>`).join('\n      ')}
-      <a class="btn" href="${root}enquire/"${page === 'enquire' ? ' aria-current="page"' : ''}>Ask about your fee</a>
+      <a class="btn btn-cyan" href="${root}enquire/"${page === 'enquire' ? ' aria-current="page"' : ''}>Ask about your fee</a>
     </nav>
   </div>
 </header>

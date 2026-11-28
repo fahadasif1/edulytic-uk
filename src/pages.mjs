@@ -46,14 +46,19 @@ export function home(config) {
     title: 'Edulytic UK | Master\'s fees for international students already in the UK',
     description: 'Onshore Master\'s fees for international students already in the UK, at University of Law, BPP University and Arden University.',
     body: `
-<section class="wrap intro">
-  <h1>Master's fees for international students already in the UK</h1>
-  <p class="lede">If you are in the UK now, you may be able to pay a reduced tuition fee. We check whether you qualify and help you apply to ${listNames(unis.map((u) => esc(u.name)))}.</p>
-  ${feeTable(config, unis)}
-  <p><a class="btn" href="enquire/">Ask about your fee</a></p>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Master's fees for international students already in the UK</h1>
+      <p class="lede">If you are in the UK now, you may be able to pay a reduced tuition fee. We check whether you qualify and help you apply to ${listNames(unis.map((u) => esc(u.name)))}.</p>
+      <p><a class="btn btn-cyan" href="enquire/">Ask about your fee</a></p>
+    </div>
+    <div class="panel">${feeTable(config, unis)}</div>
+  </div>
 </section>
 
-<section class="wrap block">
+<section class="band tint">
+<div class="wrap block">
   <h2>Before you change visa</h2>
   <div>
     <p>Tell us which visa you hold now. It affects what you can apply for.</p>
@@ -64,9 +69,11 @@ export function home(config) {
       <li>Rules on bringing family members are limited for taught Master's courses (<a href="https://www.gov.uk/student-visa/family-members" rel="noopener">Family members</a>).</li>
     </ul>
   </div>
+</div>
 </section>
 
-<section class="wrap block">
+<section class="band">
+<div class="wrap block">
   <h2>How applying works</h2>
   <ol>
     <li>You send us your current visa, past study and the subject you want.</li>
@@ -74,14 +81,17 @@ export function home(config) {
     <li>We help you prepare your documents and apply.</li>
     <li>The university confirms your course, fee and deposit in writing. Wait for this before you pay.</li>
   </ol>
+</div>
 </section>
 
-<section class="wrap block">
+<section class="band cyan">
+<div class="wrap block">
   <h2>Scholarship evenings</h2>
   <div>
     <p data-until="2026-12-02T18:00:00Z">The next one is in Canterbury on Wednesday 2 December 2026, at Canterbury Cathedral Lodge. Doors open at 14:00.</p>
     <p>Dinner is free, UK universities attend and there is a live scholarship draw. Terms apply. <a href="events/">Details and booking</a></p>
   </div>
+</div>
 </section>`,
   };
 }
@@ -95,30 +105,42 @@ export function university(config, u) {
     title: `${u.name} onshore Master's fees | Edulytic UK`,
     description: `Master's courses at ${u.name} for international students already in the UK. Ask about the onshore fee.`,
     body: `
-<section class="wrap intro">
-  <h1>${esc(u.name)}</h1>
-  <p class="lede">${esc(u.intro)}</p>
-  ${courseFees(config, u)}
-  <p class="small">${u.twoYearFee ? '' : `We have not confirmed a two-year course at ${esc(u.name)}. `}Ask us which start dates carry the onshore fee.</p>
-  <p><a class="btn" href="${root}enquire/?university=${u.slug}">Ask about ${esc(u.short)}</a></p>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>${esc(u.name)}</h1>
+      <p class="lede">${esc(u.intro)}</p>
+      <p><a class="btn btn-cyan" href="${root}enquire/?university=${u.slug}">Ask about ${esc(u.short)}</a></p>
+    </div>
+    <div class="panel">
+      ${courseFees(config, u)}
+      <p class="small">${u.twoYearFee ? '' : `We have not confirmed a two-year course at ${esc(u.name)}. `}Ask us which start dates carry the onshore fee.</p>
+    </div>
+  </div>
 </section>
 
-<section class="wrap block">
+<section class="band">
+<div class="wrap block">
   <h2>${esc(u.coursesTitle)}</h2>
   <div>
     <ul>${u.courses.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>
     <p class="small">Taken from <a href="${esc(u.source)}" rel="noopener">${esc(u.short)}'s website</a>. A course listed here may not carry the onshore fee.</p>
   </div>
+</div>
 </section>
 ${u.facts.length ? `
-<section class="wrap block">
+<section class="band tint">
+<div class="wrap block">
   <h2>Good to know</h2>
   <dl>${u.facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
+</div>
 </section>` : ''}
 
-<section class="wrap block">
+<section class="band">
+<div class="wrap block">
   <h2>Other universities</h2>
   <ul>${others.map((o) => `<li><a href="${root}${o.slug}/">${esc(o.name)}</a></li>`).join('')}</ul>
+</div>
 </section>`,
   };
 }
@@ -137,7 +159,8 @@ export function enquire(config) {
     title: 'Ask about your fee | Edulytic UK',
     description: 'Ask which Master\'s courses and onshore fees are open to you.',
     body: `
-<section class="wrap enquire">
+<section class="band tint">
+<div class="wrap enquire">
     <div>
       <h1>Ask about your fee</h1>
       <p>Tell us a little about you. We will reply with the courses and fees we can check for your situation.</p>
@@ -163,6 +186,7 @@ export function enquire(config) {
       <p class="status" role="status" aria-live="polite"></p>
       <noscript><p class="status">This form needs JavaScript. Please contact us using the details on this page.</p></noscript>
     </form>
+</div>
 </section>`,
   };
 }

@@ -4,7 +4,7 @@
   "useCustomDomain": false,
   "pagesBasePath": "/edulytic-uk/",
   "mainSiteUrl": "https://edulytic.com/",
-  "enquiryEndpoint": "",
+  "enquiryEndpoint": "https://script.google.com/macros/s/AKfycbwniZlB_QrgA88hOWYTAgTz6zHIIlmzU4fjdNExrvGZwsVU-Odn5Dmlsa9HkGMrpfai/exec",
   "contact": {
     "phone": "",
     "whatsapp": "",

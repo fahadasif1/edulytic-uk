@@ -2,9 +2,10 @@
  * Receives enquiries from the Edulytic UK website and adds them to this spreadsheet.
  * Use it only in the NEW enquiries sheet (Extensions > Apps Script), never in the events sheet.
  * Setup steps are in the README.
+ *
+ * @OnlyCurrentDoc
  */
 var SHEET_NAME = 'Enquiries';
-var NOTIFY_EMAIL = ''; // optional: an address to alert for each new enquiry
 var MAX_PER_MINUTE = 30;
 
 var HEADERS = ['Received', 'Full name', 'Email', 'Phone', 'City', 'Current visa', 'University',
@@ -77,7 +78,6 @@ function doPost(e) {
       lock.releaseLock();
     }
 
-    notify(clean);
     return reply({ ok: true });
   } catch (error) {
     console.error(error);
@@ -88,15 +88,6 @@ function doPost(e) {
 /** Stops typed text being run as a spreadsheet formula, and keeps phone numbers as typed. */
 function asText(value) {
   return /^[=+\-@\t\r0]/.test(value) ? "'" + value : value;
-}
-
-function notify(c) {
-  if (!NOTIFY_EMAIL) return;
-  try {
-    MailApp.sendEmail(NOTIFY_EMAIL, 'New UK enquiry', 'A new enquiry is in the Enquiries sheet.\nUniversity: ' + c.university);
-  } catch (error) {
-    console.error(error); // the enquiry is already saved
-  }
 }
 
 function reply(object) {
